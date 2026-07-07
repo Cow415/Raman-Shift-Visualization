@@ -10,7 +10,7 @@ def plot_spectrum(shift, intensity, title=None):
     Plot a single Raman spectrum.
     """
     # Plot
-    plt.figure(figsize=(6, 3))
+    plt.figure(figsize=(8, 4))
     plt.plot(shift, intensity)
 
     plt.xlabel("Raman Shift (cm$^{-1}$)")

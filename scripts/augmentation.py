@@ -82,10 +82,3 @@ def random_peak_broadening(intensity):
     # Calculate sigma
     sigma = np.random.uniform(0.5, 2.5)
     return gaussian_filter1d(intensity, sigma)
-
-# ===
-def estimate_snr():
-    pass
-
-def aug_pipeline():
-    pass

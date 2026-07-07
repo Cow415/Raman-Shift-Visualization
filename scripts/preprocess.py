@@ -143,7 +143,7 @@ def normalize_intensity(intensity, shift=None, mode="minmax"):
     else:
         raise ValueError(f"Unknown normalization mode: {mode}")
 
-    return normalized.astype(np.float32)
+    return np.asarray(normalized, dtype=np.float32)
 
 def normalize_spectrum(spectrum, mode="minmax"):
     """
@@ -245,7 +245,3 @@ def standardize_dataset(spectra, mode="vector"):
         Standardized spectra set
     """
     return [normalize_spectrum(spec, mode=mode) for spec in spectra]
-
-# === 
-def preprocess_pair():
-    pass
