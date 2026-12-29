@@ -1,6 +1,10 @@
 # Raman Shift Visualization
-Simple scripts to preprocess and visualize raman spectra, as well as compare across sample groups.
+Simple scripts and notebook to process and visualize Raman spectra, such as average and such.
 
+Reads in file formats of 2 columns, column 1 being Raman shift, and column 2 being intensity.
+
+Visualized data involves PLA, ABS, PETG, PolyC, PolySty, Silica; with and without an clearing agent dyed tissue.
+Also applied to a batch of data for dyed and clear agar hydrogel.
 
 ## Organization
     Raman Shift Visualization/
@@ -12,8 +16,9 @@ Simple scripts to preprocess and visualize raman spectra, as well as compare acr
     │   ├── loader.py
     │   ├── preprocess.py
     │   ├── visualization.py
-    ├── data_vis.ipynb
-    ├── data_analysis.ipynb
+    ├── gel_data_vis.ipynb
+    ├── plastic_data_vis.ipynb
+    ├── plastic_data_analysis.ipynb
     ├── README.md
     ├── .gitignore
     └── .gitattributes
